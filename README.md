@@ -57,8 +57,8 @@ Soy desarrollador full-stack y apasionado por **Angular y Node.js**. Me encanta 
 
 ## 📫 Contacto
 
-- Email: johnescastiblanco@gmail.com  
-- LinkedIn: [John Castiblanco](https://www.linkedin.com/in/johncastiblanco/)  
+- Email: estebanvaronyepes@gmail.com
+- LinkedIn: [Daniel Varon](https://www.linkedin.com/in/daniel-esteban-varon)  
 
 
 ---
@@ -67,7 +67,7 @@ Soy desarrollador full-stack y apasionado por **Angular y Node.js**. Me encanta 
  
 - 🚀 Implementación de badges dinámicos y gamificación  
 - 📊 Visualización de datos y dashboards  
-- 🌐 Creación de APIs escalables y microservicios  
+- 🌐 Creación de APIs escalables y microservicios
 
 ---
 ![Banner](https://placehold.co/1200x200?text=Siempre+aprendiendo,+siempre+construyendo+cosas+increíbles)
